@@ -42,6 +42,7 @@
 - [Bitbucket Pipelines](https://bitbucket.org/product/features/pipelines) – CI/CD integrated into Bitbucket repositories.
 - [Azure Pipelines](https://azure.microsoft.com/en-us/products/devops/pipelines/) – CI/CD service for Azure DevOps.
 - [Jenkins](https://www.jenkins.io/) – Widely used open-source automation server.
+- [CI Router](https://ci-router.com/) – Runs GitHub Actions jobs on the best of 15+ compute providers, chosen per job on price and speed, with a one-line `runs-on` change.
 
 ## Pipeline Configuration & Orchestration
 
