@@ -60,6 +60,7 @@
 - [pytest](https://docs.pytest.org/) – Popular Python testing framework.
 - [JUnit](https://junit.org/) – Standard testing framework for Java applications.
 - [Keploy](https://keploy.io/) – Open-source API testing tool that turns recorded traffic into regression tests and mocks, run as a step in GitHub Actions, GitLab CI or Jenkins.
+- [agent-eval-action](https://github.com/rxlee123/agent-eval-action) – GitHub Action that compares recorded AI agent runs and fails the pipeline on pass-rate regressions, cost budget overruns or p95 latency spikes, offline and dependency-free.
 
 ## Container & Kubernetes CI/CD
 
