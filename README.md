@@ -89,6 +89,7 @@
 ## Infrastructure as Code
 
 - [Terraform](https://www.terraform.io/) – Declarative infrastructure provisioning tool.
+- [NoctHost Terraform Provider](https://registry.terraform.io/providers/DanielChernov7/nocthost/latest) - Provisions and manages NoctHost cloud servers with Terraform or OpenTofu.
 - [Pulumi](https://www.pulumi.com/) – Infrastructure as code using general-purpose languages.
 - [Ansible](https://www.ansible.com/) – Configuration management and automation platform.
 - [AWS CloudFormation](https://aws.amazon.com/cloudformation/) – Infrastructure as code service for AWS.
