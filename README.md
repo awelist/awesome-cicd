@@ -77,6 +77,7 @@
 - [Capistrano](https://capistranorb.com/) – Remote server automation tool for deployments.
 - [LaunchDarkly](https://launchdarkly.com/) – Feature flagging and release control platform.
 - [Feature Flags](https://martinfowler.com/articles/feature-toggles.html) – Progressive delivery and deployment safety techniques.
+- [Worre](https://worre.dev/) - Windows dashboard for deployments and pending approvals across Azure DevOps Services Environments.
 
 ## DevSecOps & Security
 
