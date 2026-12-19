@@ -49,6 +49,7 @@
 - [Tekton](https://tekton.dev/) – Kubernetes-native framework for building CI/CD systems.
 - [Argo Workflows](https://argo-workflows.readthedocs.io/) – Workflow engine for Kubernetes-based pipelines.
 - [Argo CD](https://argo-cd.readthedocs.io/) – GitOps continuous delivery tool for Kubernetes.
+- [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins) – Open-source Agent Skill and zero-dependency Go CLI for configuring, tracking, diagnosing, and verifying Jenkins CI/CD pipelines.
 - [Spinnaker](https://spinnaker.io/) – Multi-cloud continuous delivery platform.
 
 ## Build & Test Automation
