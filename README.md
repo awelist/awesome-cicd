@@ -35,6 +35,7 @@
 
 ## CI/CD Platforms
 
+- [CI Router](https://ci-router.com/) – Runs GitHub Actions jobs on compute providers chosen per job on price and speed, with a one-line `runs-on` change.
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD automation integrated with GitHub repositories.
 - [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – Built-in CI/CD platform within GitLab.
 - [CircleCI](https://circleci.com/) – Cloud-native CI/CD platform with strong container support.
