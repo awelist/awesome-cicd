@@ -93,6 +93,7 @@
 - [Ansible](https://www.ansible.com/) – Configuration management and automation platform.
 - [AWS CloudFormation](https://aws.amazon.com/cloudformation/) – Infrastructure as code service for AWS.
 - [Crossplane](https://crossplane.io/) – Kubernetes-based infrastructure orchestration.
+- [oxid](https://github.com/ops0-ai/oxid) - Terraform and OpenTofu engine that lets parallel pipelines apply with per-resource locks.
 
 ## Observability & Feedback
 
