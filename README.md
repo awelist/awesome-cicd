@@ -85,6 +85,7 @@
 - [Trivy](https://aquasecurity.github.io/trivy/) – Container image and filesystem vulnerability scanner.
 - [Checkov](https://www.checkov.io/) – Infrastructure as code security scanner.
 - [GitGuardian](https://www.gitguardian.com/) – Detect secrets and credentials in repositories.
+- [Sophon PDF Redaction Audit](https://github.com/Sophon-LLC/sophon-mcp) – Offline CLI, GitHub Action with SARIF 2.1.0 Code Scanning output, and pre-commit hook that detects failed PDF redactions and residual metadata leaks in CI.
 
 ## Infrastructure as Code
 
