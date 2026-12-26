@@ -75,6 +75,7 @@
 - [Octopus Deploy](https://octopus.com/) – Deployment automation and release management platform.
 - [Flux](https://fluxcd.io/) – GitOps tool for continuous delivery on Kubernetes.
 - [Capistrano](https://capistranorb.com/) – Remote server automation tool for deployments.
+- [Changeover](https://github.com/upWatchly/changeover) – Release Docker Compose services in order and roll back the group to its previous images.
 - [LaunchDarkly](https://launchdarkly.com/) – Feature flagging and release control platform.
 - [Feature Flags](https://martinfowler.com/articles/feature-toggles.html) – Progressive delivery and deployment safety techniques.
 
