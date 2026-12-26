@@ -60,6 +60,7 @@
 - [pytest](https://docs.pytest.org/) – Popular Python testing framework.
 - [JUnit](https://junit.org/) – Standard testing framework for Java applications.
 - [Keploy](https://keploy.io/) – Open-source API testing tool that turns recorded traffic into regression tests and mocks, run as a step in GitHub Actions, GitLab CI or Jenkins.
+- [Contract Guard](https://github.com/Sa7cez/contract-guard) – MIT-licensed offline validator for structured LLM output that checks JSON/JSONL samples against a declarative JSON contract and cost budget, as a CLI or composite GitHub Action with zero network calls.
 
 ## Container & Kubernetes CI/CD
 
