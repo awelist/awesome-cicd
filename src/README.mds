@@ -1,6 +1,6 @@
 doc "Awesome CI/CD" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
   | > A curated list of tools, platforms, frameworks, practices, and learning resources for **Continuous Integration and Continuous Delivery/Deployment (CI/CD)** across modern software development workflows.
 
@@ -56,7 +56,7 @@ toc = auto
     | - [Capistrano](https://capistranorb.com/) – Remote server automation tool for deployments.
     | - [LaunchDarkly](https://launchdarkly.com/) – Feature flagging and release control platform.
     | - [Feature Flags](https://martinfowler.com/articles/feature-toggles.html) – Progressive delivery and deployment safety techniques.
-    | - [Worre](https://worre.dev/) - Windows dashboard for monitoring Azure DevOps deployment environments, comparing deployed builds with pending approvals, and managing release approvals.
+    | - [Worre](https://worre.dev/) — Windows dashboard for monitoring Azure DevOps deployment environments, comparing deployed builds with pending approvals, and managing release approvals.
   }
 
   section "DevSecOps & Security" {
@@ -69,7 +69,7 @@ toc = auto
 
   section "Infrastructure as Code" {
     | - [Terraform](https://www.terraform.io/) – Declarative infrastructure provisioning tool.
-    | - [NoctHost Terraform Provider](https://registry.terraform.io/providers/DanielChernov7/nocthost/latest) - Provisions and manages NoctHost cloud servers with Terraform or OpenTofu.
+    | - [NoctHost Terraform Provider](https://registry.terraform.io/providers/DanielChernov7/nocthost/latest) — Provisions and manages NoctHost cloud servers with Terraform or OpenTofu.
     | - [Pulumi](https://www.pulumi.com/) – Infrastructure as code using general-purpose languages.
     | - [Ansible](https://www.ansible.com/) – Configuration management and automation platform.
     | - [AWS CloudFormation](https://aws.amazon.com/cloudformation/) – Infrastructure as code service for AWS.
@@ -113,11 +113,11 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops)
-    | - [Awesome GitLab](https://github.com/brandonhimpfen/awesome-gitlab)
-    | - [Awesome GitHub](https://github.com/brandonhimpfen/awesome-github)
-    | - [Awesome Kubernetes](https://github.com/brandonhimpfen/awesome-kubernetes)
-    | - [Awesome Docker](https://github.com/brandonhimpfen/awesome-docker)
+    | - [Awesome DevOps](https://github.com/awelist/awesome-devops)
+    | - [Awesome GitLab](https://github.com/awelist/awesome-gitlab)
+    | - [Awesome GitHub](https://github.com/awelist/awesome-github)
+    | - [Awesome Kubernetes](https://github.com/awelist/awesome-kubernetes)
+    | - [Awesome Docker](https://github.com/awelist/awesome-docker)
   }
 
   section "Contribute" {
