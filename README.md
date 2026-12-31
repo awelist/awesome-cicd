@@ -37,7 +37,7 @@
 ## CI/CD Platforms
 
 - [GitHub Actions](https://github.com/features/actions) – Native CI/CD automation integrated with GitHub repositories.
-- [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) – Built-in CI/CD platform within GitLab.
+- [GitLab CI/CD](https://docs.gitlab.com/ci/) – Built-in CI/CD platform within GitLab.
 - [CircleCI](https://circleci.com/) – Cloud-native CI/CD platform with strong container support.
 - [Travis CI](https://www.travis-ci.com/) – Hosted CI service popular in open-source projects.
 - [Bitbucket Pipelines](https://bitbucket.org/product/features/pipelines) – CI/CD integrated into Bitbucket repositories.
@@ -118,13 +118,12 @@
 ### Tutorials
 
 - [CI/CD with GitHub Actions](https://docs.github.com/en/actions) – Official GitHub Actions documentation and examples.
-- [GitLab CI/CD Tutorials](https://docs.gitlab.com/ee/ci/examples/) – Practical GitLab pipeline examples.
+- [GitLab CI/CD Tutorials](https://docs.gitlab.com/ci/examples/) – Practical GitLab pipeline examples.
 - [Jenkins User Documentation](https://www.jenkins.io/doc/) – Guides for Jenkins pipelines and administration.
 
 ### Guides
 
-- [CI/CD Best Practices](https://docs.gitlab.com/ee/ci/pipelines/best_practices.html) – Recommended pipeline design patterns.
-- [Progressive Delivery](https://www.weave.works/technologies/progressive-delivery/) – Safe deployment strategies for production.
+- [CI/CD Best Practices](https://docs.gitlab.com/ci/pipelines/pipeline_efficiency/) – Recommended pipeline design patterns.
 - [DevSecOps Guide](https://owasp.org/www-project-devsecops-guideline/) – Integrating security into CI/CD pipelines.
 
 ### Courses
